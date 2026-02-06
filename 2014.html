@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2014 Geography Exam | AMU</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="2014.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="logo.png" type="image/png">
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h1><i class="fas fa-globe-africa"></i> 2014 Geography Exam</h1>
+                    <p class="lead">AMU Final Exam - Complete Questions with Solutions</p>
+                </div>
+                <a href="index.html" class="btn-home">
+                    <i class="fas fa-home"></i> Home
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <!-- Statistics Panel -->
+        <div class="stats-panel">
+            <div class="row text-center">
+                <div class="col-md-3 col-6">
+                    <div class="stat-number" id="tf-score-2014">0</div>
+                    <div class="stat-label">T/F Correct</div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-number" id="mc-score-2014">0</div>
+                    <div class="stat-label">MC Correct</div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-number" id="match-score-2014">0</div>
+                    <div class="stat-label">Matching Correct</div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-number" id="total-score-2014">0%</div>
+                    <div class="stat-label">Overall Score</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation Tabs -->
+        <ul class="nav nav-tabs" id="examTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="tf-tab" data-bs-toggle="tab" data-bs-target="#tf-section" type="button">Part I: True/False (1pt each)</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="match-tab" data-bs-toggle="tab" data-bs-target="#match-section" type="button">Part II: Matching (1pt each)</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="mc-tab" data-bs-toggle="tab" data-bs-target="#mc-section" type="button">Part III: Multiple Choice (1pt each)</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="short-tab" data-bs-toggle="tab" data-bs-target="#short-section" type="button">Part IV: Short Answer (4pts)</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="workout-tab" data-bs-toggle="tab" data-bs-target="#workout-section" type="button">Part V: Workout Problems (10pts)</button>
+            </li>
+        </ul>
+        
+        <div class="tab-content" id="examContent">
+            <!-- True/False Section -->
+            <div class="tab-pane fade show active" id="tf-section" role="tabpanel">
+                <div class="section-header">
+                    <h2><i class="fas fa-check-circle"></i> Part I: True/False (1pt each)</h2>
+                    <p>Write true if the statement is correct and false if the statement is incorrect.</p>
+                </div>
+                <div id="tf-questions-container"></div>
+            </div>
+            
+            <!-- Matching Section -->
+            <div class="tab-pane fade" id="match-section" role="tabpanel">
+                <div class="section-header">
+                    <h2><i class="fas fa-link"></i> Part II: Matching (1pt each)</h2>
+                    <p>Match the terms listed under column "A" with column "B".</p>
+                </div>
+                <div id="match-container"></div>
+            </div>
+            
+            <!-- Multiple Choice Section -->
+            <div class="tab-pane fade" id="mc-section" role="tabpanel">
+                <div class="section-header">
+                    <h2><i class="fas fa-list-ol"></i> Part III: Multiple Choice (1pt each)</h2>
+                    <p>Choose the best answer and write letter of your choice only on the answer sheet.</p>
+                </div>
+                <div id="mc-questions-container"></div>
+            </div>
+            
+            <!-- Short Answer Section -->
+            <div class="tab-pane fade" id="short-section" role="tabpanel">
+                <div class="section-header">
+                    <h2><i class="fas fa-pen-alt"></i> Part IV: Short Answer (4pts total)</h2>
+                    <p>Give short and precise answer to the following questions.</p>
+                </div>
+                <div id="short-answers-container"></div>
+            </div>
+            
+            <!-- Workout Problems Section -->
+            <div class="tab-pane fade" id="workout-section" role="tabpanel">
+                <div class="section-header">
+                    <h2><i class="fas fa-calculator"></i> Part V: Workout Problems (10pts total)</h2>
+                    <p>Show all necessary steps as per request.</p>
+                </div>
+                <div id="workout-container"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>2014 AMU Geography Final Exam | Interactive Preparation Tool</p>
+            <p><a href="index.html"><i class="fas fa-arrow-left"></i> Back to Home</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="2014.js"></script>
+</body>
+</html>
